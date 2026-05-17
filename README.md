@@ -1,6 +1,7 @@
 EduSpark Project | React.js + Node.js + TypeScript
 
 Project Overview:
+
 This project is a full-stack educational web application built using React.js, Node.js, TypeScript, Vite, and TailwindCSS.
 It provides a modern and responsive learning platform with both frontend and backend functionality.
 
@@ -38,6 +39,7 @@ Key Features:
 * Interactive UI components
 
 Project Structure:
+
 src folder contains frontend code
 public folder contains static assets
 backend folder contains server code
@@ -62,9 +64,9 @@ Learning Outcomes:
 
 Connect With Me:
 
-LinkedIn: [https://www.linkedin.com/
+LinkedIn: https://www.linkedin.com/mohini-malap
 
-GitHub: [https://github.com/Mohini-Malap
+GitHub: https://github.com/Mohini-Malap
 
 
 Author:
