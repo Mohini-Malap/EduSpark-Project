@@ -40,12 +40,12 @@ Key Features:
 
 Project Structure:
 
-src folder contains frontend code
-public folder contains static assets
-backend folder contains server code
-package.json contains dependencies
-vite.config.ts contains Vite configuration
-tailwind.config.ts contains Tailwind setup
+- src folder contains frontend code
+- public folder contains static assets
+- backend folder contains server code
+- package.json contains dependencies
+- vite.config.ts contains Vite configuration
+- tailwind.config.ts contains Tailwind setup
 
 How to Use:
 1. Download or clone the project
@@ -64,7 +64,7 @@ Learning Outcomes:
 
 Connect With Me:
 
-LinkedIn: https://www.linkedin.com/mohini-malap
+LinkedIn: https://www.linkedin.com/in/mohini-malap
 
 GitHub: https://github.com/Mohini-Malap
 
